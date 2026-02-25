@@ -4,7 +4,7 @@ Este proyecto se encuentra actualmente en desarrollo activo. La funcionalidad pr
 
 ---
 
-# BuildGate - Sistema de Control de Acceso Inteligente
+# BuildGate - Sistema de Control de Acceso a Edificios
 
 BuildGate es un sistema de control de acceso construido con Spring Boot y principios de Clean Arquitecture. Proporciona gestión de acceso temporal mediante códigos QR para edificios con autenticación JWT y autorización basada en roles.
 
